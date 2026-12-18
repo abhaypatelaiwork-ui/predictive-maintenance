@@ -1,0 +1,24 @@
+artifact_path: file:d:/Project/predictive-maintenance/notebooks/mlruns/1/models/m-2bf17f04db6a49d7afe2228542d9696c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.15
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-2bf17f04db6a49d7afe2228542d9696c
+model_size_bytes: 11204129
+model_uuid: m-2bf17f04db6a49d7afe2228542d9696c
+prompts: null
+run_id: ec62907a70814fc6bec6e69feadb6a68
+utc_time_created: '2026-12-16 08:54:32.127333'

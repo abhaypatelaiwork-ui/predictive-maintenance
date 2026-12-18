@@ -1,0 +1,26 @@
+{
+  "features": [
+    "temperature",
+    "pressure",
+    "vibration",
+    "humidity",
+    "equipment_Pump",
+    "equipment_Turbine",
+    "location_Chicago",
+    "location_Houston",
+    "location_New York",
+    "location_San Francisco"
+  ],
+  "equipment": [
+    "Compressor",
+    "Pump",
+    "Turbine"
+  ],
+  "location": [
+    "Atlanta",
+    "Chicago",
+    "Houston",
+    "New York",
+    "San Francisco"
+  ]
+}

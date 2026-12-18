@@ -1,0 +1,26 @@
+artifact_path: file:d:/Project/predictive-maintenance/notebooks/mlruns/1/models/m-abff6a6711c545b38399a91b959e2b67/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.15
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+    - xgboost.core.Booster
+    - xgboost.sklearn.XGBClassifier
+mlflow_version: 3.18.1
+model_id: m-abff6a6711c545b38399a91b959e2b67
+model_size_bytes: 353222
+model_uuid: m-abff6a6711c545b38399a91b959e2b67
+prompts: null
+run_id: 6bffe2ecd06a4805959f07829588c579
+utc_time_created: '2026-12-16 08:56:07.090502'
